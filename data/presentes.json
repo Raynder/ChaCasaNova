@@ -1,0 +1,74 @@
+[
+  {
+    "id": "air-fryer",
+    "nome": "Air Fryer",
+    "foto": "assets/presentes/air-fryer.svg",
+    "link": ""
+  },
+  {
+    "id": "jogo-de-panelas",
+    "nome": "Jogo de Panelas",
+    "foto": "assets/presentes/jogo-de-panelas.svg",
+    "link": ""
+  },
+  {
+    "id": "sofa-retratil",
+    "nome": "Sofá Retrátil",
+    "foto": "assets/presentes/sofa-retratil.svg",
+    "link": ""
+  },
+  {
+    "id": "churrasqueira",
+    "nome": "Churrasqueira",
+    "foto": "assets/presentes/churrasqueira.svg",
+    "link": ""
+  },
+  {
+    "id": "micro-ondas",
+    "nome": "Micro-ondas",
+    "foto": "assets/presentes/micro-ondas.svg",
+    "link": ""
+  },
+  {
+    "id": "geladeira",
+    "nome": "Geladeira",
+    "foto": "assets/presentes/geladeira.svg",
+    "link": ""
+  },
+  {
+    "id": "cama-queen",
+    "nome": "Cama Queen",
+    "foto": "assets/presentes/cama-queen.svg",
+    "link": ""
+  },
+  {
+    "id": "smart-tv-55-polegadas",
+    "nome": "Smart TV 55 polegadas",
+    "foto": "assets/presentes/smart-tv-55-polegadas.svg",
+    "link": ""
+  },
+  {
+    "id": "jogo-de-toalhas",
+    "nome": "Jogo de Toalhas",
+    "foto": "assets/presentes/jogo-de-toalhas.svg",
+    "link": ""
+  },
+  {
+    "id": "kit-ferramentas",
+    "nome": "Kit Ferramentas",
+    "foto": "assets/presentes/kit-ferramentas.svg",
+    "link": ""
+  },
+  {
+    "id": "potes-hermeticos",
+    "nome": "Potes Herméticos",
+    "foto": "assets/presentes/potes-hermeticos.svg",
+    "link": ""
+  },
+  {
+    "id": "rede-de-descanso",
+    "nome": "Rede de Descanso",
+    "foto": "assets/presentes/rede-de-descanso.svg",
+    "link": ""
+  }
+]
