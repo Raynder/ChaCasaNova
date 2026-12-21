@@ -104,12 +104,12 @@ let lista=[], editando=null, fotoNova=null; // fotoNova = dataURL jpeg
 function aviso(t,err){const m=$('msg');m.textContent=t;m.className='msg'+(err?' err':'');m.style.display='block';clearTimeout(aviso._t);aviso._t=setTimeout(()=>m.style.display='none',err?6000:2800);}
 
 // ---- GitHub API ----
-const api=(path,opt={})=>fetch(`https://api.github.com/repos/${repo}/contents/${path}`,{...opt,headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(opt.headers||{})}});
+const api=(path,opt={})=>fetch(`https://api.github.com/repos/${repo}/contents/${path}`,{cache:'no-store',...opt,headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(opt.headers||{})}});
 const b64=s=>{const b=new TextEncoder().encode(s);let r='';b.forEach(x=>r+=String.fromCharCode(x));return btoa(r);};
 const unb64=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
 
 async function lerLista(){
-  const r=await api(ARQ+'?ref='+Date.now()); // evita cache
+  const r=await api(ARQ);
   if(r.status===404) return {lista:[],sha:undefined};
   if(!r.ok) throw new Error(r.status===401||r.status===403?'Token inválido ou sem permissão.':'Erro ao ler a lista ('+r.status+').');
   const j=await r.json();
@@ -120,16 +120,16 @@ async function gravar(msg,mutar){
   const {lista:atual,sha}=await lerLista();
   const nova=mutar(atual);
   const r=await api(ARQ,{method:'PUT',body:JSON.stringify({message:msg,content:b64(JSON.stringify(nova,null,2)+'\n'),sha})});
-  if(!r.ok) throw new Error('Não foi possível salvar ('+r.status+').');
+  if(!r.ok) throw new Error(r.status===403?'Seu token não tem permissão de escrita (Contents: Read and write).':'Não foi possível salvar ('+r.status+').');
   lista=nova;
 }
 async function enviarArquivo(path,dataUrl,msg){
-  let sha; const ex=await api(path+'?ref='+Date.now()); if(ex.ok) sha=(await ex.json()).sha;
+  let sha; const ex=await api(path); if(ex.ok) sha=(await ex.json()).sha;
   const r=await api(path,{method:'PUT',body:JSON.stringify({message:msg,content:dataUrl.split(',')[1],sha})});
-  if(!r.ok) throw new Error('Falha ao enviar a foto ('+r.status+').');
+  if(!r.ok) throw new Error(r.status===403?'Seu token não tem permissão de escrita (Contents: Read and write).':'Falha ao enviar a foto ('+r.status+').');
 }
 async function apagarArquivo(path){
-  try{const ex=await api(path+'?ref='+Date.now()); if(!ex.ok) return;
+  try{const ex=await api(path); if(!ex.ok) return;
     await api(path,{method:'DELETE',body:JSON.stringify({message:'Remove foto',sha:(await ex.json()).sha})});}catch{}
 }
 
@@ -187,11 +187,11 @@ $('salvar').onclick=()=>ocupado(async()=>{
   if(fotoNova){
     const path=`assets/presentes/${id}-${Date.now().toString(36)}.jpg`;
     await enviarArquivo(path,fotoNova,'Foto: '+nome);
-    if(foto&&foto!==path) apagarArquivo(foto);
     foto=path;
   }
   const reg={id,nome,foto,link};
   await gravar((editando?'Edita: ':'Adiciona: ')+nome,l=>{const i=l.findIndex(x=>x.id===id);if(i>=0)l[i]=reg;else l.push(reg);return l;});
+  if(fotoNova&&antigo&&antigo.foto&&antigo.foto.startsWith('assets/presentes/')) await apagarArquivo(antigo.foto);
   limpar();aviso('Salvo! O site atualiza em ~1 minuto.');
 });
 
@@ -202,7 +202,7 @@ async function excluir(it){
   if(!confirm(`Excluir "${it.nome}"?`))return;
   await ocupado(async()=>{
     await gravar('Remove: '+it.nome,l=>l.filter(x=>x.id!==it.id));
-    if(it.foto&&it.foto.startsWith('assets/presentes/')) apagarArquivo(it.foto);
+    if(it.foto&&it.foto.startsWith('assets/presentes/')) await apagarArquivo(it.foto);
     if(editando===it.id)limpar();
     aviso('Excluído.');
   });
