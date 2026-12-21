@@ -285,8 +285,28 @@ img,svg{max-width:100%}
 }
 
 /* ---------- Lista dinâmica ---------- */
+/* A foto ocupa o card inteiro; nome e botão (só contorno) ficam por cima, embaixo */
+.grid .card{position:relative;aspect-ratio:4/5;padding:14px;gap:8px;justify-content:flex-end;overflow:hidden;isolation:isolate}
+/* borda suave: moldura creme com um fio marrom por dentro, desenhada sobre a foto */
+.grid .card{border:0}
+.grid .card::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;border:4px solid rgba(255,248,230,.9);box-shadow:inset 0 0 0 1px rgba(59,36,18,.22);transition:box-shadow .3s}
+.grid .card:hover::after{box-shadow:inset 0 0 0 1px rgba(59,36,18,.45)}
 a.card{text-decoration:none;color:inherit;cursor:pointer}
+.card .tile{position:absolute;inset:0;z-index:-1;width:auto;height:auto;border:0;border-radius:0}
 .tile img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.tile img[src$=".svg"]{object-fit:contain;padding:12% 12% 40%}
 .card:hover .tile img{transform:scale(1.06)}
-.tile svg:not([viewBox="0 0 80 64"]){width:64px;height:64px}
+/* degradê claro só no rodapé: some em foto de fundo branco e dá leitura em foto escura */
+.card .tile:has(img)::after{content:'';position:absolute;inset:50% 0 0;background:linear-gradient(transparent,rgba(255,250,238,.8) 50%,rgba(255,250,238,.88))}
+.card .tile svg{width:72px;height:72px;margin-bottom:30%}
+/* halo claro: mantém o texto legível em foto clara ou escura */
+.card .nm,.card .btn{color:var(--brown);font-weight:700;text-shadow:0 0 3px #fff8e6,0 0 6px #fff8e6,0 0 10px #fff8e6}
+.card .btn,.card.taken .btn{width:100%;background:transparent;border:2px solid var(--brown);box-shadow:0 0 0 1px rgba(255,248,230,.75),inset 0 0 0 1px rgba(255,248,230,.75)}
+.card .btn svg{filter:drop-shadow(0 0 2px #fff8e6) drop-shadow(0 0 4px #fff8e6)}
+.card .btn:hover,a.card:hover .btn{background:rgba(255,248,230,.45)}
 .vazio{grid-column:1/-1;text-align:center;font-family:Caveat,cursive;font-size:28px;color:var(--brown2)}
+@media (max-width:700px){
+  .grid .card{aspect-ratio:2/3;padding:10px;gap:6px}
+  .card .tile svg{width:52px;height:52px;margin-bottom:50%}
+  .card .tile:has(img)::after{inset:55% 0 0}
+}
