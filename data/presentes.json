@@ -1,14 +1,212 @@
 [
   {
-    "id": "air-fryer",
-    "nome": "Air Fryer",
-    "foto": "assets/presentes/air-fryer.svg",
+    "id": "jogo-de-panelas",
+    "nome": "Jogo de panelas p/ indução",
+    "foto": "assets/presentes/jogo-de-panelas.svg",
     "link": ""
   },
   {
-    "id": "jogo-de-panelas",
-    "nome": "Jogo de Panelas",
-    "foto": "assets/presentes/jogo-de-panelas.svg",
+    "id": "panela-de-pressao-eletrica",
+    "nome": "Panela de pressão elétrica",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "colher-de-silicone-espatula-concha",
+    "nome": "Colher de silicone / espátula / concha",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "panela-de-arroz-eletrica",
+    "nome": "Panela de arroz elétrica",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "panela-de-pressao-sem-ser-eletrica",
+    "nome": "Panela de pressão (sem ser elétrica)",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "forma-de-bolo",
+    "nome": "Forma de bolo",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "assadeira",
+    "nome": "Assadeira",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "peneiras",
+    "nome": "Peneiras",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "medidores",
+    "nome": "Medidores",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "rodinho-de-pia",
+    "nome": "Rodinho de pia",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "prendedores-para-embalagem",
+    "nome": "Prendedores para embalagem",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "descanso-de-panela",
+    "nome": "Descanso de panela",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "jogo-de-pratos",
+    "nome": "Jogo de pratos",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "jogo-de-pratos-de-sobremesa",
+    "nome": "Jogo de pratos de sobremesa",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "jogo-de-copos",
+    "nome": "Jogo de copos",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "taca-para-vinho",
+    "nome": "Taça para vinho",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "travessas",
+    "nome": "Travessas",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "jarra-de-suco",
+    "nome": "Jarra de suco",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "garrafa-de-cafe",
+    "nome": "Garrafa de café",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "sousplat",
+    "nome": "Sousplat",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "mop",
+    "nome": "Mop",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "lixeira-para-cozinha",
+    "nome": "Lixeira para cozinha",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "lixeira-para-banheiro",
+    "nome": "Lixeira para banheiro",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "panos-de-prato",
+    "nome": "Panos de prato",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "varal-de-chao",
+    "nome": "Varal de chão",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "micro-ondas",
+    "nome": "Micro-ondas",
+    "foto": "assets/presentes/micro-ondas.svg",
+    "link": ""
+  },
+  {
+    "id": "forno",
+    "nome": "Forno",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "cesto-de-roupa-suja",
+    "nome": "Cesto de roupa suja",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "jogo-de-toalhas",
+    "nome": "Jogo de toalhas",
+    "foto": "assets/presentes/jogo-de-toalhas.svg",
+    "link": ""
+  },
+  {
+    "id": "tapetes",
+    "nome": "Tapetes",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "jogo-de-cama",
+    "nome": "Jogo de cama",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "mesa-de-centro",
+    "nome": "Mesa de centro",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "cortinas",
+    "nome": "Cortinas",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "painel",
+    "nome": "Painel",
+    "foto": "",
+    "link": ""
+  },
+  {
+    "id": "air-fryer",
+    "nome": "Air Fryer",
+    "foto": "assets/presentes/air-fryer.svg",
     "link": ""
   },
   {
@@ -21,12 +219,6 @@
     "id": "churrasqueira",
     "nome": "Churrasqueira",
     "foto": "assets/presentes/churrasqueira.svg",
-    "link": ""
-  },
-  {
-    "id": "micro-ondas",
-    "nome": "Micro-ondas",
-    "foto": "assets/presentes/micro-ondas.svg",
     "link": ""
   },
   {
@@ -45,12 +237,6 @@
     "id": "smart-tv-55-polegadas",
     "nome": "Smart TV 55 polegadas",
     "foto": "assets/presentes/smart-tv-55-polegadas.svg",
-    "link": ""
-  },
-  {
-    "id": "jogo-de-toalhas",
-    "nome": "Jogo de Toalhas",
-    "foto": "assets/presentes/jogo-de-toalhas.svg",
     "link": ""
   },
   {
