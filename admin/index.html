@@ -41,7 +41,24 @@ button:disabled{opacity:.5;cursor:wait}
 .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .hide{display:none!important}
 ol{margin:6px 0 0;padding-left:20px;font-size:14px;line-height:1.5}
-table.t{width:100%;border-collapse:collapse;font-size:14px}table.t td,table.t th{padding:6px 8px;border-top:1px solid #d8c9a4;text-align:left;vertical-align:top}</style>
+table.t{width:100%;border-collapse:collapse;font-size:14px}table.t td,table.t th{padding:6px 8px;border-top:1px solid #d8c9a4;text-align:left;vertical-align:top}.acts{display:flex;gap:8px;flex:none}
+.item .t a{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.t{min-width:520px}
+@media (max-width:640px){
+  main{padding:16px 10px 70px}
+  h1{font-size:24px}
+  .box{padding:14px;border-radius:14px}
+  .item{display:grid;grid-template-columns:56px 1fr;gap:6px 12px;align-items:start}
+  .item .th{width:56px;height:56px}
+  .item .t b{font-size:15px;line-height:1.25}
+  .acts{grid-column:1/-1;display:grid;grid-template-columns:44px 44px 1fr 1fr;gap:8px}
+  .item button{padding:8px 6px;font-size:14px;min-height:40px}
+  .row button{flex:1 1 100%;min-height:44px}
+  input[type=text],input[type=url],input[type=password]{font-size:16px}
+  .top{align-items:flex-start}
+}
+</style>
 </head>
 <body>
 <main id="gate" style="max-width:420px;padding-top:15vh">
@@ -180,7 +197,8 @@ function desenhar(){
     else{const s=document.createElement('span');s.textContent='sem link (abre o PIX)';t.appendChild(s);}
     const up=mk('↑',()=>mover(i,-1),'ghost'),dn=mk('↓',()=>mover(i,1),'ghost'),ed=mk('Editar',()=>editar(it),'ghost'),rm=mk('Excluir',()=>excluir(it),'del');
     up.disabled=i===0;dn.disabled=i===lista.length-1;
-    d.append(th,t,up,dn,ed,rm);box.appendChild(d);
+    const ac=document.createElement('div');ac.className='acts';ac.append(up,dn,ed,rm);
+    d.append(th,t,ac);box.appendChild(d);
   });
 }
 function mk(txt,fn,cls){const b=document.createElement('button');b.textContent=txt;b.className=cls||'';b.onclick=fn;return b;}
@@ -257,9 +275,9 @@ async function carregarConv(){
   const sim=d.rsvp.filter(x=>x.vai);
   $('cSim').textContent=sim.length;$('cPes').textContent=sim.reduce((a,x)=>a+(x.pessoas||1),0);
   $('cNao').textContent=d.rsvp.length-sim.length;$('cGift').textContent=d.gifts.length;
-  $('tRsvp').innerHTML='<table class="t"><tr><th>Nome</th><th>Vai?</th><th>Pessoas</th><th>Recado</th><th>Quando</th></tr>'+d.rsvp.map(x=>`<tr><td>${esc(x.nome)}</td><td>${x.vai?'Sim':'Não'}</td><td>${x.vai?x.pessoas:''}</td><td>${esc(x.recado)}</td><td>${dt(x.created_at)}</td></tr>`).join('')+'</table>';
+  $('tRsvp').innerHTML='<div class="tw"><table class="t"><tr><th>Nome</th><th>Vai?</th><th>Pessoas</th><th>Recado</th><th>Quando</th></tr>'+d.rsvp.map(x=>`<tr><td>${esc(x.nome)}</td><td>${x.vai?'Sim':'Não'}</td><td>${x.vai?x.pessoas:''}</td><td>${esc(x.recado)}</td><td>${dt(x.created_at)}</td></tr>`).join('')+'</table></div>';
   const nomes={};try{(await (await fetch('../data/presentes.json?'+Date.now())).json()).forEach(p=>nomes[p.id]=p.nome)}catch{}
-  $('tGifts').innerHTML='<table class="t"><tr><th>Presente</th><th>Quem comprou</th><th>Quando</th></tr>'+d.gifts.map(x=>`<tr><td>${x.gift_id.startsWith('pix-')?'💸 Pix':esc(nomes[x.gift_id]||x.gift_id)}</td><td>${esc(x.comprador)}</td><td>${dt(x.created_at)}</td></tr>`).join('')+'</table>';
+  $('tGifts').innerHTML='<div class="tw"><table class="t"><tr><th>Presente</th><th>Quem comprou</th><th>Quando</th></tr>'+d.gifts.map(x=>`<tr><td>${x.gift_id.startsWith('pix-')?'💸 Pix':esc(nomes[x.gift_id]||x.gift_id)}</td><td>${esc(x.comprador)}</td><td>${dt(x.created_at)}</td></tr>`).join('')+'</table></div>';
 }
 $('verConv').onclick=carregarConv;$('recarregar').onclick=carregarConv;
 $('senha').addEventListener('keydown',e=>{if(e.key==='Enter')carregarConv();});
