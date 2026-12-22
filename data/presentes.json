@@ -509,5 +509,12 @@
     "nome": "Kit lavanderia",
     "foto": "assets/presentes/kit-lavanderia-mxy30ywb.jpg",
     "link": "https://br.shp.ee/CyWyux8K"
+  },
+  {
+    "id": "escrivaninha",
+    "nome": "Escrivaninha",
+    "foto": "assets/presentes/escrivaninha-mxy3k6k1.jpg",
+    "link": "https://br.shp.ee/XQhSyQoo",
+    "preco": "R$ 192,21"
   }
 ]
