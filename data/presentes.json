@@ -93,7 +93,8 @@
     "id": "jogo-de-pratos-de-sobremesa",
     "nome": "Jogo de pratos de sobremesa",
     "foto": "assets/presentes/jogo-de-pratos-de-sobremesa-mxxixnhr.jpg",
-    "link": "https://br.shp.ee/FrebUGbD"
+    "link": "https://br.shp.ee/FrebUGbD",
+    "preco": "R$ 40,90"
   },
   {
     "id": "jogo-de-copos",
@@ -120,7 +121,8 @@
     "id": "jarra-de-suco",
     "nome": "Jarra de suco",
     "foto": "assets/presentes/jarra-de-suco-mxxjbsru.jpg",
-    "link": "https://br.shp.ee/sXQUdSju"
+    "link": "https://br.shp.ee/sXQUdSju",
+    "preco": "R$ 39,99"
   },
   {
     "id": "garrafa-de-cafe",
@@ -140,7 +142,8 @@
     "id": "mop",
     "nome": "Mop",
     "foto": "assets/presentes/mop-mxxm3pvd.jpg",
-    "link": "https://br.shp.ee/7JG8KBD8"
+    "link": "https://br.shp.ee/7JG8KBD8",
+    "preco": "R$ 95,00"
   },
   {
     "id": "lixeira-para-cozinha",
@@ -164,7 +167,8 @@
     "id": "varal-de-chao",
     "nome": "Varal de chão",
     "foto": "assets/presentes/varal-de-chao-mxxmb46b.jpg",
-    "link": "https://br.shp.ee/nQPZJnbc"
+    "link": "https://br.shp.ee/nQPZJnbc",
+    "preco": "R$ 76,99"
   },
   {
     "id": "micro-ondas",
@@ -191,7 +195,8 @@
     "id": "jogo-de-toalhas",
     "nome": "Jogo de toalhas",
     "foto": "assets/presentes/jogo-de-toalhas-mxxn8ens.jpg",
-    "link": "https://br.shp.ee/78gZfxpB"
+    "link": "https://br.shp.ee/78gZfxpB",
+    "preco": "R$ 145,26"
   },
   {
     "id": "tapetes",
@@ -210,19 +215,22 @@
     "id": "mesa-de-centro",
     "nome": "Mesa de centro",
     "foto": "assets/presentes/mesa-de-centro-mxxobxib.jpg",
-    "link": "https://br.shp.ee/7UH5CEEu"
+    "link": "https://br.shp.ee/7UH5CEEu",
+    "preco": "R$ 179,99"
   },
   {
     "id": "cortinas",
     "nome": "Cortinas",
     "foto": "assets/presentes/cortinas-mxxolobm.jpg",
-    "link": "https://br.shp.ee/76oEnh9Z"
+    "link": "https://br.shp.ee/76oEnh9Z",
+    "preco": "R$ 257,90"
   },
   {
     "id": "painel",
     "nome": "Painel",
     "foto": "assets/presentes/painel-mxxoshpu.jpg",
-    "link": "https://br.shp.ee/UNgJbJ9u"
+    "link": "https://br.shp.ee/UNgJbJ9u",
+    "preco": "R$ 831,91"
   },
   {
     "id": "air-fryer",
@@ -279,7 +287,8 @@
     "id": "rede-de-descanso",
     "nome": "Rede de Descanso",
     "foto": "assets/presentes/rede-de-descanso-mxxxlpsz.jpg",
-    "link": "https://br.shp.ee/c87X61Y2"
+    "link": "https://br.shp.ee/c87X61Y2",
+    "preco": "a partir de R$ 69,00"
   },
   {
     "id": "sousplat-2",
@@ -298,19 +307,22 @@
     "id": "forno-eletrico",
     "nome": "Forno elétrico",
     "foto": "assets/presentes/forno-eletrico-mxxn08to.jpg",
-    "link": "https://br.shp.ee/89YbLKTx"
+    "link": "https://br.shp.ee/89YbLKTx",
+    "preco": "R$ 408,41"
   },
   {
     "id": "jogo-de-cama-queen",
     "nome": "Jogo de cama queen",
     "foto": "assets/presentes/jogo-de-cama-queen-mxxo5j80.jpg",
-    "link": "https://br.shp.ee/iL8kjTF2"
+    "link": "https://br.shp.ee/iL8kjTF2",
+    "preco": "R$ 169,90"
   },
   {
     "id": "tapete-redondo",
     "nome": "Tapete redondo",
     "foto": "assets/presentes/tapete-redondo-mxxqrt6x.jpg",
-    "link": "https://br.shp.ee/yqrdpZ9k"
+    "link": "https://br.shp.ee/yqrdpZ9k",
+    "preco": "a partir de R$ 59,90"
   },
   {
     "id": "mesa-de-jantar",
@@ -386,7 +398,8 @@
     "id": "espelho",
     "nome": "Espelho P/ banheiro",
     "foto": "assets/presentes/espelho-mxxyxr9o.jpg",
-    "link": "https://br.shp.ee/vPbSKV3z"
+    "link": "https://br.shp.ee/vPbSKV3z",
+    "preco": "R$ 189,90"
   },
   {
     "id": "purificador-de-agua",
@@ -399,31 +412,36 @@
     "id": "jogo-de-talheres",
     "nome": "Jogo de talheres",
     "foto": "assets/presentes/jogo-de-talheres-mxxzn9e4.jpg",
-    "link": "https://br.shp.ee/88QYLYty"
+    "link": "https://br.shp.ee/88QYLYty",
+    "preco": "R$ 68,89"
   },
   {
     "id": "pratos-rasos",
     "nome": "Pratos rasos",
     "foto": "assets/presentes/pratos-rasos-mxxzqv7d.jpg",
-    "link": "https://br.shp.ee/c5hSgHDQ"
+    "link": "https://br.shp.ee/c5hSgHDQ",
+    "preco": "R$ 189,91"
   },
   {
     "id": "ramequin-coracao",
     "nome": "Ramequin coração",
     "foto": "assets/presentes/ramequin-coracao-mxxzvrvw.jpg",
-    "link": "https://br.shp.ee/jvquh6f2"
+    "link": "https://br.shp.ee/jvquh6f2",
+    "preco": "a partir de R$ 13,90"
   },
   {
     "id": "travessas-oval",
     "nome": "Travessas oval",
     "foto": "assets/presentes/travessas-oval-mxy20mv1.jpg",
-    "link": "https://br.shp.ee/t6w8RZ3s"
+    "link": "https://br.shp.ee/t6w8RZ3s",
+    "preco": "R$ 62,00"
   },
   {
     "id": "queijeira",
     "nome": "Queijeira",
     "foto": "assets/presentes/queijeira-mxy241cg.jpg",
-    "link": "https://br.shp.ee/dNVgEdkH"
+    "link": "https://br.shp.ee/dNVgEdkH",
+    "preco": "R$ 61,90"
   },
   {
     "id": "porta-frios",
@@ -436,7 +454,8 @@
     "id": "descanso-de-panela-2",
     "nome": "Descanso de panela",
     "foto": "assets/presentes/descanso-de-panela-2-mxy281yk.jpg",
-    "link": "https://br.shp.ee/myN1CVTU"
+    "link": "https://br.shp.ee/myN1CVTU",
+    "preco": "R$ 19,99"
   },
   {
     "id": "petisqueira",
@@ -466,7 +485,8 @@
     "id": "decoracao-banheiro",
     "nome": "Decoração banheiro",
     "foto": "assets/presentes/decoracao-banheiro-mxy2gtud.jpg",
-    "link": "https://br.shp.ee/MCnCHL87"
+    "link": "https://br.shp.ee/MCnCHL87",
+    "preco": "R$ 35,00"
   },
   {
     "id": "organizador",
@@ -478,37 +498,43 @@
     "id": "bandeija-cafe-da-manha",
     "nome": "Bandeija café da manhã",
     "foto": "assets/presentes/bandeija-cafe-da-manha-mxy2mk8t.jpg",
-    "link": "https://br.shp.ee/BD1CUQ1G"
+    "link": "https://br.shp.ee/BD1CUQ1G",
+    "preco": "R$ 67,99"
   },
   {
     "id": "depurador-de-ar",
     "nome": "Depurador de ar",
     "foto": "assets/presentes/depurador-de-ar-mxy2sfj5.jpg",
-    "link": "https://br.shp.ee/E4zVJJyb"
+    "link": "https://br.shp.ee/E4zVJJyb",
+    "preco": "R$ 341,05"
   },
   {
     "id": "jogo-de-xicaras",
     "nome": "Jogo de xícaras",
     "foto": "assets/presentes/jogo-de-xicaras-mxy2tz6j.jpg",
-    "link": "https://br.shp.ee/Pic9kWH4"
+    "link": "https://br.shp.ee/Pic9kWH4",
+    "preco": "R$ 91,12"
   },
   {
     "id": "kit-utensilios",
     "nome": "Kit utensílios",
     "foto": "assets/presentes/kit-utensilios-mxy2vq29.jpg",
-    "link": "https://br.shp.ee/a3kSk5YU"
+    "link": "https://br.shp.ee/a3kSk5YU",
+    "preco": "R$ 25,89"
   },
   {
     "id": "escova-sanitaria",
     "nome": "Escova sanitária",
     "foto": "assets/presentes/escova-sanitaria-mxy2yxpd.jpg",
-    "link": "https://br.shp.ee/wjAPuPRq"
+    "link": "https://br.shp.ee/wjAPuPRq",
+    "preco": "a partir de R$ 14,99"
   },
   {
     "id": "kit-lavanderia",
     "nome": "Kit lavanderia",
     "foto": "assets/presentes/kit-lavanderia-mxy30ywb.jpg",
-    "link": "https://br.shp.ee/CyWyux8K"
+    "link": "https://br.shp.ee/CyWyux8K",
+    "preco": "R$ 33,98"
   },
   {
     "id": "escrivaninha",
