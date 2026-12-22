@@ -41,7 +41,7 @@ button:disabled{opacity:.5;cursor:wait}
 .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .hide{display:none!important}
 ol{margin:6px 0 0;padding-left:20px;font-size:14px;line-height:1.5}
-</style>
+table.t{width:100%;border-collapse:collapse;font-size:14px}table.t td,table.t th{padding:6px 8px;border-top:1px solid #d8c9a4;text-align:left;vertical-align:top}</style>
 </head>
 <body>
 <main>
@@ -49,6 +49,18 @@ ol{margin:6px 0 0;padding-left:20px;font-size:14px;line-height:1.5}
     <div><h1>Lista de Presentes — Admin</h1><p class="sub">Cadastre nome, foto e (opcionalmente) link.</p></div>
     <div id="topBtns" class="hide"><a href="../" style="color:#d9c9a3;margin-right:12px">Ver site</a><button class="ghost" id="sair" style="color:var(--cream);border-color:var(--cream)">Sair</button></div>
   </div>
+
+
+  <!-- Convidados e presentes (Supabase) -->
+  <section class="box" id="conv">
+    <h2>Convidados e presentes comprados</h2>
+    <div id="convLogin"><label for="senha">Senha do painel</label><input type="password" id="senha" autocomplete="off"><div class="row"><button id="verConv">Ver</button></div></div>
+    <div id="convDados" class="hide">
+      <p><b id="cSim">0</b> confirmaram (<b id="cPes">0</b> pessoas) · <b id="cNao">0</b> não vão · <b id="cGift">0</b> presentes marcados <button class="ghost" id="recarregar" style="padding:4px 14px;margin-left:8px">Atualizar</button></p>
+      <h3>Confirmações</h3><div id="tRsvp"></div>
+      <h3>Presentes marcados como comprados</h3><div id="tGifts"></div>
+    </div>
+  </section>
 
   <!-- Login -->
   <section class="box" id="login">
@@ -225,6 +237,28 @@ $('entrar').onclick=()=>{
 $('sair').onclick=()=>{localStorage.removeItem('ccn_token');token='';location.reload();};
 $('repo').value=repo;
 if(token) iniciar();
+
+// ---- Convidados e presentes ----
+const SB_URL='https://uddscldujudsnnywmrbo.supabase.co',SB_KEY='sb_publishable_1t4Mm55RwVqKJPraJGAA0w_mcnv8rRa';
+const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dt=d=>new Date(d).toLocaleString('pt-BR');
+async function carregarConv(){
+  const pass=sessionStorage.getItem('ccn_ap')||$('senha').value;
+  const r=await fetch(SB_URL+'/rest/v1/rpc/admin_data',{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_pass:pass})});
+  if(!r.ok){sessionStorage.removeItem('ccn_ap');alert('Senha incorreta.');return;}
+  sessionStorage.setItem('ccn_ap',pass);
+  const d=await r.json();
+  const sim=d.rsvp.filter(x=>x.vai);
+  $('cSim').textContent=sim.length;$('cPes').textContent=sim.reduce((a,x)=>a+(x.pessoas||1),0);
+  $('cNao').textContent=d.rsvp.length-sim.length;$('cGift').textContent=d.gifts.length;
+  $('tRsvp').innerHTML='<table class="t"><tr><th>Nome</th><th>Vai?</th><th>Pessoas</th><th>Recado</th><th>Quando</th></tr>'+d.rsvp.map(x=>`<tr><td>${esc(x.nome)}</td><td>${x.vai?'Sim':'Não'}</td><td>${x.vai?x.pessoas:''}</td><td>${esc(x.recado)}</td><td>${dt(x.created_at)}</td></tr>`).join('')+'</table>';
+  const nomes={};try{(await (await fetch('../data/presentes.json?'+Date.now())).json()).forEach(p=>nomes[p.id]=p.nome)}catch{}
+  $('tGifts').innerHTML='<table class="t"><tr><th>Presente</th><th>Quem comprou</th><th>Quando</th></tr>'+d.gifts.map(x=>`<tr><td>${x.gift_id.startsWith('pix-')?'💸 Pix':esc(nomes[x.gift_id]||x.gift_id)}</td><td>${esc(x.comprador)}</td><td>${dt(x.created_at)}</td></tr>`).join('')+'</table>';
+  $('convLogin').classList.add('hide');$('convDados').classList.remove('hide');
+}
+$('verConv').onclick=carregarConv;$('recarregar').onclick=carregarConv;
+$('senha').addEventListener('keydown',e=>{if(e.key==='Enter')carregarConv();});
+if(sessionStorage.getItem('ccn_ap')) carregarConv();
 </script>
 </body>
 </html>

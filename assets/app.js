@@ -64,7 +64,8 @@ if(grid&&modal){
     return c;
   }
 
-  fetch('data/presentes.json?'+Date.now()).then(r=>r.json()).then(lista=>{
+  const takenReady=rpc('gifts_taken').then(ids=>ids.forEach(id=>{taken[id]=taken[id]||1;})).catch(()=>{});
+  takenReady.then(()=>fetch('data/presentes.json?'+Date.now())).then(r=>r.json()).then(lista=>{
     grid.replaceChildren(...lista.map(criarCard));
     if(!lista.length) grid.innerHTML='<p class="vazio">A lista será publicada em breve ♡</p>';
     setTimeout(revelarVisiveis,100);
@@ -90,9 +91,11 @@ if(grid&&modal){
   };
   document.getElementById('markBought').onclick=()=>{
     if(!atual) return;
-    taken[atual.dataset.id]=getGuest().nome;
-    localStorage.setItem('ccn_taken',JSON.stringify(taken));
-    atual.classList.add('taken');setRotulo(atual);
+    const card=atual,nomeItem=card.querySelector('.nm').textContent;
+    rpc('mark_gift',{p_gift:card.dataset.id,p_nome:getGuest().nome}).then(ok=>{
+      card.classList.add('taken');setRotulo(card);
+      if(ok===false) toast('Opa, alguém acabou de marcar esse presente ♡');
+    }).catch(()=>toast('Sem conexão: não consegui registrar. Tente de novo.'));
     fechar(modal);agradecer('Você escolheu “'+atual.querySelector('.nm').textContent+'”. Ficou marcado como Comprado, e isso vai ajudar muito a montar nossa casa nova.');
   };
 
@@ -102,6 +105,7 @@ if(grid&&modal){
     try{await navigator.clipboard.writeText(PIX_KEY);toast('Chave Pix copiada!');}catch{toast('Chave: '+PIX_KEY);}
   };
   document.getElementById('confirmPix').onclick=()=>{
+    rpc('mark_gift',{p_gift:'pix-'+Date.now()+'-'+Math.random().toString(36).slice(2,6),p_nome:getGuest().nome}).catch(()=>{});
     fechar(pixModal);agradecer('Seu Pix é um presente que vai direto para a nossa casa nova. Recebemos com muito carinho!');
   };
 
@@ -132,6 +136,7 @@ if(form){
     ok.textContent=vai?`Oba, ${dados.nome.split(' ')[0]}! Te esperamos dia 09/01/2027, às 16h, no churrasco 🍖🍻 Agora a lista de presentes está liberada!`:`Que pena, ${dados.nome.split(' ')[0]}! Vamos sentir sua falta ♡`;
     ok.classList.remove('show');void ok.offsetWidth;ok.classList.add('show');
     if(vai) confetti();
+    rpc('send_rsvp',{p_nome:dados.nome,p_vai:vai,p_pessoas:vai?parseInt(dados.pessoas)||1:0,p_recado:dados.recado||''}).catch(()=>toast('Sem conexão: tente confirmar de novo.'));
     const gl=document.getElementById('goList');
     if(vai){localStorage.setItem('ccn_guest',JSON.stringify({nome:dados.nome.trim(),vai:'sim'}));if(gl)gl.style.display='flex';}
     else{localStorage.removeItem('ccn_guest');if(gl)gl.style.display='none';}
