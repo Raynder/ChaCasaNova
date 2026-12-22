@@ -328,5 +328,11 @@
     "nome": "Ar condicionado",
     "foto": "assets/presentes/ar-condicionado-mxxyfug1.jpg",
     "link": "https://meli.la/111gViq"
+  },
+  {
+    "id": "kit-churrasco",
+    "nome": "Kit churrasco",
+    "foto": "assets/presentes/kit-churrasco-mxxyigba.jpg",
+    "link": "https://meli.la/1tMUkG1"
   }
 ]
