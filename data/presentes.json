@@ -3,67 +3,78 @@
     "id": "jogo-de-panelas",
     "nome": "Jogo de panelas p/ indução",
     "foto": "assets/presentes/jogo-de-panelas-mxxhw1xs.jpg",
-    "link": "https://br.shp.ee/aQD5gdxy"
+    "link": "https://br.shp.ee/aQD5gdxy",
+    "preco": "a partir de R$ 352,90"
   },
   {
     "id": "panela-de-pressao-eletrica",
     "nome": "Panela de pressão elétrica",
     "foto": "assets/presentes/panela-de-pressao-eletrica-mxxhztth.jpg",
-    "link": "https://br.shp.ee/c3N9W22g"
+    "link": "https://br.shp.ee/c3N9W22g",
+    "preco": "a partir de R$ 369,90"
   },
   {
     "id": "colher-de-silicone-espatula-concha",
     "nome": "Utensílios para cozinha",
     "foto": "assets/presentes/colher-de-silicone-espatula-concha-mxxi7j7i.jpg",
-    "link": "https://br.shp.ee/YVCMoXnm"
+    "link": "https://br.shp.ee/YVCMoXnm",
+    "preco": "a partir de R$ 39,90"
   },
   {
     "id": "panela-de-arroz-eletrica",
     "nome": "Panela de arroz elétrica",
     "foto": "assets/presentes/panela-de-arroz-eletrica-mxxi8yoy.jpg",
-    "link": "https://br.shp.ee/Dui4ndgj"
+    "link": "https://br.shp.ee/Dui4ndgj",
+    "preco": "a partir de R$ 134,90"
   },
   {
     "id": "panela-de-pressao-sem-ser-eletrica",
     "nome": "Panela de pressão",
     "foto": "assets/presentes/panela-de-pressao-sem-ser-eletrica-mxxia1m0.jpg",
-    "link": "https://br.shp.ee/caXnPTR2"
+    "link": "https://br.shp.ee/caXnPTR2",
+    "preco": "a partir de R$ 149,90"
   },
   {
     "id": "forma-de-bolo",
     "nome": "Forma de silicone",
     "foto": "assets/presentes/forma-de-bolo-mxxifd4p.jpg",
-    "link": "https://br.shp.ee/gdVWipuL"
+    "link": "https://br.shp.ee/gdVWipuL",
+    "preco": "a partir de R$ 47,80"
   },
   {
     "id": "assadeira",
     "nome": "Assadeira",
     "foto": "assets/presentes/assadeira-mxxiiepi.jpg",
-    "link": "https://br.shp.ee/66mxA6QM"
+    "link": "https://br.shp.ee/66mxA6QM",
+    "preco": "R$ 44,00"
   },
   {
     "id": "peneiras",
     "nome": "Peneiras",
     "foto": "assets/presentes/peneiras-mxxii5yu.jpg",
-    "link": "https://br.shp.ee/ugqyMQFu"
+    "link": "https://br.shp.ee/ugqyMQFu",
+    "preco": "a partir de R$ 15,98"
   },
   {
     "id": "medidores",
     "nome": "Medidores",
     "foto": "assets/presentes/medidores-mxxil084.jpg",
-    "link": "https://br.shp.ee/6kZ3kJXt"
+    "link": "https://br.shp.ee/6kZ3kJXt",
+    "preco": "a partir de R$ 29,90"
   },
   {
     "id": "rodinho-de-pia",
     "nome": "Rodinho de pia",
     "foto": "assets/presentes/rodinho-de-pia-mxximjti.jpg",
-    "link": "https://br.shp.ee/HazhazPh"
+    "link": "https://br.shp.ee/HazhazPh",
+    "preco": "a partir de R$ 13,90"
   },
   {
     "id": "prendedores-para-embalagem",
     "nome": "Prendedores para embalagem",
     "foto": "assets/presentes/prendedores-para-embalagem-mxxiobbx.jpg",
-    "link": "https://br.shp.ee/6kZ3kJXt"
+    "link": "https://br.shp.ee/6kZ3kJXt",
+    "preco": "a partir de R$ 29,90"
   },
   {
     "id": "descanso-de-panela",
@@ -75,7 +86,8 @@
     "id": "jogo-de-pratos",
     "nome": "Jogo de pratos",
     "foto": "assets/presentes/jogo-de-pratos-mxxj0qlf.jpg",
-    "link": "https://meli.la/2D8JnpX"
+    "link": "https://meli.la/2D8JnpX",
+    "preco": "R$ 78,90"
   },
   {
     "id": "jogo-de-pratos-de-sobremesa",
@@ -87,19 +99,22 @@
     "id": "jogo-de-copos",
     "nome": "Jogo de copos",
     "foto": "assets/presentes/jogo-de-copos-mxxj2yp3.jpg",
-    "link": "https://meli.la/2p8ToFw"
+    "link": "https://meli.la/2p8ToFw",
+    "preco": "R$ 22,90"
   },
   {
     "id": "taca-para-vinho",
     "nome": "Taça para vinho",
     "foto": "assets/presentes/taca-para-vinho-mxxj5mxb.jpg",
-    "link": "https://meli.la/2gbcpe4"
+    "link": "https://meli.la/2gbcpe4",
+    "preco": "R$ 141,80"
   },
   {
     "id": "travessas",
     "nome": "Travessas",
     "foto": "assets/presentes/travessas-mxxj5671.jpg",
-    "link": "https://meli.la/2G9cWYe"
+    "link": "https://meli.la/2G9cWYe",
+    "preco": "R$ 56,99"
   },
   {
     "id": "jarra-de-suco",
@@ -111,13 +126,15 @@
     "id": "garrafa-de-cafe",
     "nome": "Garrafa de café",
     "foto": "assets/presentes/garrafa-de-cafe-mxxjfeuz.jpg",
-    "link": "https://meli.la/12CNCxa"
+    "link": "https://meli.la/12CNCxa",
+    "preco": "R$ 49,72"
   },
   {
     "id": "sousplat",
     "nome": "Sousplat",
     "foto": "assets/presentes/sousplat-mxxlxiz4.jpg",
-    "link": "https://meli.la/1NwBjJX"
+    "link": "https://meli.la/1NwBjJX",
+    "preco": "R$ 39,90"
   },
   {
     "id": "mop",
@@ -153,19 +170,22 @@
     "id": "micro-ondas",
     "nome": "Micro-ondas",
     "foto": "assets/presentes/micro-ondas-mxxmop8j.jpg",
-    "link": "https://meli.la/1BdJGn8"
+    "link": "https://meli.la/1BdJGn8",
+    "preco": "R$ 692,26"
   },
   {
     "id": "forno",
     "nome": "Forno",
     "foto": "assets/presentes/forno-mxxovdp7.jpg",
-    "link": "https://meli.la/15QYuy3"
+    "link": "https://meli.la/15QYuy3",
+    "preco": "R$ 430,82"
   },
   {
     "id": "cesto-de-roupa-suja",
     "nome": "Cesto de roupa suja",
     "foto": "assets/presentes/cesto-de-roupa-suja-mxxn3mcw.jpg",
-    "link": "https://meli.la/1wNGVEi"
+    "link": "https://meli.la/1wNGVEi",
+    "preco": "R$ 64,90"
   },
   {
     "id": "jogo-de-toalhas",
@@ -183,7 +203,8 @@
     "id": "jogo-de-cama",
     "nome": "Jogo de cama",
     "foto": "assets/presentes/jogo-de-cama-mxxzwklh.jpg",
-    "link": "https://vt.tiktok.com/ZS9agtArxgYFa-YRlPV/"
+    "link": "https://vt.tiktok.com/ZS9agtArxgYFa-YRlPV/",
+    "preco": "R$ 184,46"
   },
   {
     "id": "mesa-de-centro",
@@ -225,7 +246,8 @@
     "id": "geladeira",
     "nome": "Mesa com cadeiras",
     "foto": "assets/presentes/geladeira-mxxs1azo.jpg",
-    "link": "https://meli.la/1sdNp51"
+    "link": "https://meli.la/1sdNp51",
+    "preco": "R$ 1.301,94"
   },
   {
     "id": "cama-queen",
@@ -243,13 +265,15 @@
     "id": "kit-ferramentas",
     "nome": "Escorredor de louça",
     "foto": "assets/presentes/kit-ferramentas-mxxxan8q.jpg",
-    "link": "https://meli.la/2BJZv98"
+    "link": "https://meli.la/2BJZv98",
+    "preco": "R$ 119,99"
   },
   {
     "id": "potes-hermeticos",
     "nome": "Potes Herméticos",
     "foto": "assets/presentes/potes-hermeticos-mxxxeku0.jpg",
-    "link": "https://meli.la/273WnRP"
+    "link": "https://meli.la/273WnRP",
+    "preco": "R$ 78,11"
   },
   {
     "id": "rede-de-descanso",
@@ -261,7 +285,8 @@
     "id": "sousplat-2",
     "nome": "Sousplat",
     "foto": "assets/presentes/sousplat-2-mxxjmnvl.jpg",
-    "link": "https://meli.la/1JcHb1r"
+    "link": "https://meli.la/1JcHb1r",
+    "preco": "R$ 39,90"
   },
   {
     "id": "mop-2",
@@ -291,61 +316,71 @@
     "id": "mesa-de-jantar",
     "nome": "Mesa de jantar",
     "foto": "assets/presentes/mesa-de-jantar-mxxrzoa0.jpg",
-    "link": "https://meli.la/1sdNp51"
+    "link": "https://meli.la/1sdNp51",
+    "preco": "R$ 1.301,94"
   },
   {
     "id": "tapete-passadeira",
     "nome": "Tapete passadeira",
     "foto": "assets/presentes/tapete-passadeira-mxxxqapr.jpg",
-    "link": "https://meli.la/2u9TkrQ"
+    "link": "https://meli.la/2u9TkrQ",
+    "preco": "R$ 36,89"
   },
   {
     "id": "ferro-de-passar",
     "nome": "Ferro de passar",
     "foto": "assets/presentes/ferro-de-passar-mxxxwmbs.jpg",
-    "link": "https://meli.la/1ktKZw3"
+    "link": "https://meli.la/1ktKZw3",
+    "preco": "R$ 103,00"
   },
   {
     "id": "tabua-de-passar",
     "nome": "Tábua de passar",
     "foto": "assets/presentes/tabua-de-passar-mxxy3rcs.jpg",
-    "link": "https://meli.la/1ktKZw3"
+    "link": "https://meli.la/1ktKZw3",
+    "preco": "R$ 103,00"
   },
   {
     "id": "tabua-de-carne",
     "nome": "Tábua de carne churrasco",
     "foto": "assets/presentes/tabua-de-carne-mxxy7bgt.jpg",
-    "link": "https://meli.la/2HKo65u"
+    "link": "https://meli.la/2HKo65u",
+    "preco": "R$ 69,44"
   },
   {
     "id": "tabua-de-carne-2",
     "nome": "Tábua de carne",
     "foto": "assets/presentes/tabua-de-carne-2-mxxyb011.jpg",
-    "link": "https://meli.la/2xkv7wv"
+    "link": "https://meli.la/2xkv7wv",
+    "preco": "R$ 25,96"
   },
   {
     "id": "ar-condicionado",
     "nome": "Ar condicionado",
     "foto": "assets/presentes/ar-condicionado-mxxyfug1.jpg",
-    "link": "https://meli.la/111gViq"
+    "link": "https://meli.la/111gViq",
+    "preco": "R$ 2.879,99"
   },
   {
     "id": "kit-churrasco",
     "nome": "Kit churrasco",
     "foto": "assets/presentes/kit-churrasco-mxxyigba.jpg",
-    "link": "https://meli.la/1tMUkG1"
+    "link": "https://meli.la/1tMUkG1",
+    "preco": "R$ 104,99"
   },
   {
     "id": "jogo-de-ferramentas",
     "nome": "Jogo de ferramentas",
     "foto": "assets/presentes/jogo-de-ferramentas-mxxykw3z.jpg",
-    "link": "https://meli.la/2aLhv5Y"
+    "link": "https://meli.la/2aLhv5Y",
+    "preco": "R$ 109,90"
   },
   {
     "id": "furadeira",
     "nome": "Furadeira",
     "foto": "assets/presentes/furadeira-mxxyxeno.jpg",
-    "link": "https://meli.la/1CHGdeq"
+    "link": "https://meli.la/1CHGdeq",
+    "preco": "R$ 238,55"
   },
   {
     "id": "espelho",
@@ -357,7 +392,8 @@
     "id": "purificador-de-agua",
     "nome": "Purificador de água",
     "foto": "assets/presentes/purificador-de-agua-mxxzc6o4.jpg",
-    "link": "https://meli.la/17H6a12"
+    "link": "https://meli.la/17H6a12",
+    "preco": "R$ 699,82"
   },
   {
     "id": "jogo-de-talheres",
@@ -393,7 +429,8 @@
     "id": "porta-frios",
     "nome": "Porta frios",
     "foto": "assets/presentes/porta-frios-mxy260et.jpg",
-    "link": "https://meli.la/24FjT9o"
+    "link": "https://meli.la/24FjT9o",
+    "preco": "R$ 48,99"
   },
   {
     "id": "descanso-de-panela-2",

@@ -47,7 +47,8 @@ if(grid&&modal){
     const nm=document.createElement('div');nm.className='nm';nm.textContent=it.nome;
     const btn=document.createElement(temLink?'span':'button');btn.className='btn';
     btn.innerHTML=GIFT+(temLink?'Ver presente':'Presentear');
-    c.append(tile,nm,btn);
+    const pr=document.createElement('div');pr.className='pr';pr.textContent=it.preco||'';
+    c.append(tile,nm);if(it.preco)c.append(pr);c.append(btn);
     if(!temLink&&taken[it.id]) marcar(c);
     io.observe(c);
     return c;

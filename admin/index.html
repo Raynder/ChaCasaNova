@@ -80,6 +80,8 @@ ol{margin:6px 0 0;padding-left:20px;font-size:14px;line-height:1.5}
       </div>
       <label for="link">Link <small>(opcional — se preencher, clicar no card redireciona para ele)</small></label>
       <input type="url" id="link" placeholder="https://…">
+      <label for="preco">Preço <small>(opcional — ex.: R$ 149,90 ou a partir de R$ 39,90)</small></label>
+      <input type="text" id="preco" maxlength="40" placeholder="R$ 0,00">
       <div class="row">
         <button id="salvar">Salvar presente</button>
         <button class="ghost hide" id="cancelar">Cancelar edição</button>
@@ -155,7 +157,7 @@ function desenhar(){
     const d=document.createElement('div');d.className='item';
     const th=document.createElement('div');th.className='th';if(it.foto)th.style.backgroundImage=`url("../${it.foto}")`;
     const t=document.createElement('div');t.className='t';
-    const b=document.createElement('b');b.textContent=it.nome;t.appendChild(b);
+    const b=document.createElement('b');b.textContent=it.nome+(it.preco?' — '+it.preco:'');t.appendChild(b);
     if(it.link){const a=document.createElement('a');a.href=it.link;a.target='_blank';a.rel='noopener';a.textContent=it.link;t.appendChild(a);}
     else{const s=document.createElement('span');s.textContent='sem link (abre o PIX)';t.appendChild(s);}
     const up=mk('↑',()=>mover(i,-1),'ghost'),dn=mk('↓',()=>mover(i,1),'ghost'),ed=mk('Editar',()=>editar(it),'ghost'),rm=mk('Excluir',()=>excluir(it),'del');
@@ -165,8 +167,8 @@ function desenhar(){
 }
 function mk(txt,fn,cls){const b=document.createElement('button');b.textContent=txt;b.className=cls||'';b.onclick=fn;return b;}
 function preview(src){$('prev').style.backgroundImage=src?`url("${src}")`:'';}
-function limpar(){editando=null;fotoNova=null;$('nome').value='';$('link').value='';$('arq').value='';preview('');$('formTitulo').textContent='Novo presente';$('cancelar').classList.add('hide');}
-function editar(it){editando=it.id;fotoNova=null;$('nome').value=it.nome;$('link').value=it.link||'';$('arq').value='';preview(it.foto?'../'+it.foto:'');$('formTitulo').textContent='Editar presente';$('cancelar').classList.remove('hide');scrollTo({top:0,behavior:'smooth'});}
+function limpar(){editando=null;fotoNova=null;$('nome').value='';$('link').value='';$('preco').value='';$('arq').value='';preview('');$('formTitulo').textContent='Novo presente';$('cancelar').classList.add('hide');}
+function editar(it){editando=it.id;fotoNova=null;$('nome').value=it.nome;$('link').value=it.link||'';$('preco').value=it.preco||'';$('arq').value='';preview(it.foto?'../'+it.foto:'');$('formTitulo').textContent='Editar presente';$('cancelar').classList.remove('hide');scrollTo({top:0,behavior:'smooth'});}
 
 $('arq').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{fotoNova=await reduzir(f);preview(fotoNova);}catch(x){aviso(x.message,1);}};
 $('cancelar').onclick=limpar;
@@ -178,7 +180,8 @@ async function ocupado(fn){
 }
 
 $('salvar').onclick=()=>ocupado(async()=>{
-  const nome=$('nome').value.trim(); let link=$('link').value.trim();
+  const nome=$('nome').value.trim(); let link=$('link').value.trim(); let preco=$('preco').value.trim();
+  if(/^[\d.,]+$/.test(preco)) preco='R$ '+preco;
   if(!nome){aviso('Informe o nome.',1);return;}
   if(link&&!/^https?:\/\//i.test(link)) link='https://'+link;
   const antigo=lista.find(x=>x.id===editando);
@@ -189,7 +192,7 @@ $('salvar').onclick=()=>ocupado(async()=>{
     await enviarArquivo(path,fotoNova,'Foto: '+nome);
     foto=path;
   }
-  const reg={id,nome,foto,link};
+  const reg={id,nome,foto,link};if(preco)reg.preco=preco;
   await gravar((editando?'Edita: ':'Adiciona: ')+nome,l=>{const i=l.findIndex(x=>x.id===id);if(i>=0)l[i]=reg;else l.push(reg);return l;});
   if(fotoNova&&antigo&&antigo.foto&&antigo.foto.startsWith('assets/presentes/')) await apagarArquivo(antigo.foto);
   limpar();aviso('Salvo! O site atualiza em ~1 minuto.');
