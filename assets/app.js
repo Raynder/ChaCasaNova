@@ -122,7 +122,6 @@ if(grid&&modal){
 // ===== Confirmação de presença =====
 const form=document.getElementById('rsvp');
 if(form){
-  if(location.search.includes('lista')) setTimeout(()=>toast('Confirme sua presença para liberar a lista de presentes 😉'),600);
   form.addEventListener('submit',e=>{
     e.preventDefault();
     const campo=form.querySelector('[name=nome]'),fld=campo.closest('.fld');
@@ -133,7 +132,7 @@ if(form){
     localStorage.setItem('ccn_rsvp',JSON.stringify(lista));
     const ok=document.getElementById('ok');
     const vai=dados.vai==='sim';
-    ok.textContent=vai?`Oba, ${dados.nome.split(' ')[0]}! Te esperamos dia 09/01/2027, às 16h, no churrasco 🍖🍻 Agora a lista de presentes está liberada!`:`Que pena, ${dados.nome.split(' ')[0]}! Vamos sentir sua falta ♡`;
+    ok.textContent=vai?`Oba, ${dados.nome.split(' ')[0]}! Te esperamos dia 09/01/2027, às 16h, no churrasco 🍖🍻`:`Que pena, ${dados.nome.split(' ')[0]}! Vamos sentir sua falta ♡`;
     ok.classList.remove('show');void ok.offsetWidth;ok.classList.add('show');
     if(vai) confetti();
     rpc('send_rsvp',{p_nome:dados.nome,p_vai:vai,p_pessoas:vai?parseInt(dados.pessoas)||1:0,p_recado:dados.recado||''}).catch(()=>toast('Sem conexão: tente confirmar de novo.'));
